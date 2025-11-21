@@ -1,0 +1,310 @@
+body{
+    font-family: sans-serif;
+    /* ^ link https://www.w3schools.com/cssref/pr_font_font-family.asp */
+    margin: auto;
+    background-color: rgb(90, 90, 214);
+}
+
+#web-3{
+    display: grid;
+    grid-template-columns: 2fr;
+    color: white;
+    grid-template-areas: "header"
+                         "main"
+                         "aside"
+                         "footer"
+} 
+/* I "#web-3" har jeg hentet inspirasjon fra forelesningen */
+
+main{
+    grid-area: main;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 2rem;
+    /* I "main" har jeg hentet inspirasjon fra forelesningene */
+    
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+
+nav{
+    grid-area: nav;
+    padding: 2rem;
+    overflow: auto;
+    background-color: white;
+    /* I "nav har jeg hentet inspirasjon fra forelesnigen */
+    background-image: url(binary.jpg)
+     /* Link til bilde https://www.vecteezy.com/vector-art/204251-binary-code-techno-background */
+    /* For linje 39 ^ link https://www.w3schools.com/cssref/pr_background-image.asp */
+}
+nav ul{
+    display: flex;
+    align-items: baseline;
+    padding: 2rem;
+    justify-content: space-between;
+    background-color: black;
+    overflow: auto;
+    /* i denne "nav ul" har jeg hentet inspirasjon fra forelesningen */
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: lightblue;
+}
+
+article{
+    margin: 10px;
+    background-color: rgb(74, 45, 155);
+    padding: 2rem;
+    justify-content: center;
+    padding-top: initial;
+    max-width: 300px;
+}
+
+section{
+    font-size: medium;
+    padding: 2rem;
+    margin: 5px;
+    text-align: center
+    
+}
+
+.kontakt{
+    width: 100%;
+    background-color: yellowgreen;
+    color: black;
+}
+
+li{
+    font-size: large;
+}
+
+body{
+    background-color: black;
+
+}
+
+
+
+form{
+    display: flex;
+    color: black;
+    flex-direction: column;
+    text-align: center;
+    column-gap: 5px
+}
+/* Hentet inspirasjon fra denne siden til kontaktskjema css https://www.w3schools.com/howto/howto_css_contact_section.asp */
+
+#map{
+    width: 100%;
+
+}
+
+.kart{
+    width: 100%;
+}
+
+footer{
+    grid-area: footer;
+    display: block;
+    padding: 5rem;
+    text-align: center;
+    color: white;
+    background-color: black;
+}
+/* Gjorde denne om til Grid */
+
+.fa{
+    font-size: x-large;
+    width: 40px;
+    text-align: center;
+    text-decoration: none;
+    padding: 30px;
+    margin: 20px;
+    
+    /* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+}
+
+.fa-facebook{
+    background-color: darkblue;
+    color: whitesmoke;
+}
+/* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+
+.fa-twitter{
+    background-color: rgb(25, 122, 154);
+    color: whitesmoke;
+}
+/* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+
+.fa-pinterest{
+    background-color: rgb(160, 13, 13);
+    color: whitesmoke;
+}
+/* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+
+.fa-facebook:before{
+    font-size: 25px;
+}
+/* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+
+.fa-twitter:before{
+    font-size: 25px;
+}
+/* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+
+.fa-instagram:before{
+    font-size: 25px;
+}
+/* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+
+
+input[type=text], select, textarea {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid rgb(74, 84, 142);
+    margin-top: 6px;
+    margin-bottom: 9px;
+  }
+  /* Hentet inspirasjon fra denne siden til kontaktskjema css https://www.w3schools.com/howto/howto_css_contact_section.asp */
+  
+  input[type=submit] {
+    background-color: rgb(30, 15, 114);
+    color: rgb(255, 255, 255);
+    padding: 12px 20px;
+    font-size: medium;
+  }
+  /* Hentet inspirasjon fra denne siden til kontaktskjema css https://www.w3schools.com/howto/howto_css_contact_section.asp */
+  
+  input[type=submit]:hover {
+    background-color: #710f0f;
+  }
+  /* Hentet inspirasjon fra denne siden til kontaktskjema css https://www.w3schools.com/howto/howto_css_contact_section.asp */
+  
+  #skjemaoppsett {
+    padding: 10px;
+    font-size: large;
+  }
+  /* Hentet inspirasjon fra denne siden til kontaktskjema css https://www.w3schools.com/howto/howto_css_contact_section.asp */
+  
+  .design{
+    float: right;
+    width: 50%;
+    margin-top: 10px;
+    padding: 4px;
+  }
+  /* Hentet inspirasjon fra denne siden til kontaktskjema css https://www.w3schools.com/howto/howto_css_contact_section.asp */
+  
+  .oppsett {
+    display: flex;
+  }
+
+  /* Hentet inspirasjon fra denne siden til kontaktskjema css https://www.w3schools.com/howto/howto_css_contact_section.asp */
+
+  @media only screen and (max-width: 434px) {
+    #web-3{
+        display: grid;
+        grid-template-columns: 2fr;
+        color: white;
+        grid-template-areas: "header"
+                             "main"
+                             "aside"
+                             "footer";
+    }
+    body{
+        background-color: rgb(80, 18, 80);
+
+    }
+
+    .column, input[type=submit] {
+        width: 100%;
+        margin-top: 0;
+      }
+      /*  ^ Hentet inspirasjon fra denne siden til kontaktskjema css https://www.w3schools.com/howto/howto_css_contact_section.asp */
+
+      label{
+        color: white
+      }
+}
+/* i "media screen" har jeg hentet inspirasjon fra https://stackoverflow.com/questions/16443380/common-css-media-queries-break-points */
+
+
+@media only screen and (min-width: 435px) and (max-width: 830px){
+    #web-3{
+        display: grid;
+        grid-template-columns: 2fr;
+        color: white;
+        grid-template-areas: "header"
+                             "main"
+                             "aside"
+                             "footer";
+    }
+    body{
+        background-color: darkgreen;
+    }
+    .column, input[type=submit] {
+        width: 100%;
+        margin-top: 0;
+      }
+      /*  ^ Hentet inspirasjon fra denne siden til kontaktskjema css https://www.w3schools.com/howto/howto_css_contact_section.asp */
+
+      .fa{
+        font-size: x-large;
+        width: 40px;
+        text-align: center;
+        text-decoration: none;
+        padding: 30px;
+        margin: 20px;
+        
+        /* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+    }
+
+    label{
+        color: white;
+    }
+}
+/* i "media screen" har jeg hentet inspirasjon fra https://stackoverflow.com/questions/16443380/common-css-media-queries-break-points */
+
+@media only screen and (min-width: 831px) {
+    #web-3{
+        display: grid;
+        grid-template-columns: 2fr;
+        color: white;
+        grid-template-areas: "header"
+                             "main"
+                             "aside"
+                             "footer";
+    }
+    body{
+        background-color: rgb(90, 90, 214);
+        
+    }
+    
+    .column, input[type=submit] {
+        width: 100%;
+        margin-top: 0;
+      }
+      /*  ^ Hentet inspirasjon fra denne siden til kontaktskjema css https://www.w3schools.com/howto/howto_css_contact_section.asp */
+
+      .fa{
+        font-size: x-large;
+        width: 40px;
+        text-align: center;
+        text-decoration: none;
+        padding: 30px;
+        margin: 20px;
+        
+        /* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+    }
+    
+    label{
+        color:white;
+    }
+    
+
+} 
+/* i "media screen" har jeg hentet inspirasjon fra https://stackoverflow.com/questions/16443380/common-css-media-queries-break-points */

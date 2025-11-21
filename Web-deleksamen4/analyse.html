@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Her er Analyse siden min oss siden min">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="analysestyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!--CSS hentet fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp -->
+
+    <title>Info om IT-Hjelp</title>
+     <!--Facebook Card-->
+     <meta property="og:title" content="IT card"/>
+     <meta property="og:url" content="https://itstud.hiof.no/~amanig/Web-deleksamen4/analyse.html"/>
+     <meta property="og:description" content="Mitt IT card"/>
+     <meta property="og:image" content="https://itstud.hiof.no/~amanig/Web-deleksamen4/pc.jpg"/>
+     <meta property="og:image:alt" content="bilde av pc"/>
+     <!-- ^ Har hentet inspirasjon fra forelesningen-->
+     <!-- ^ https://developers.facebook.com/docs/sharing/webmasters -->
+ 
+     <!-- Twitter Card-->
+     <meta name="twitter:card" content="summary_large_image"/>
+     <meta name="twitter:title" content="IT card"/>
+     <meta name="twitter:site" content="https://itstud.hiof.no/~amanig/Web-deleksamen4/analyse.html"/>
+     <meta name="twitter:creator" content="@amanig"/>
+     <meta name="twitter:description" content="Mitt IT card"/>
+     <meta name="twitter:image" content="https://itstud.hiof.no/~amanig/Web-deleksamen4/pc.jpg"/>
+     <meta name="twitter:image:alt" content="bilde av pc"/>
+     <!-- ^ Har hentet inspirasjon fra forelesningen-->
+     <!-- ^ https://developer.twitter.com/en/docs/twitter-for-websites/cards/overview/markup -->
+</head>
+<body>
+    <div id="webtop">
+    <header>
+        <nav>
+            <h3><a href="web-deleksamen2.html">IT-Hjelp</a></h3>
+
+            <ul id="main">
+                 <li><a href="web-deleksamen2.html">Hjem</a></li>
+                 <li><a href="uuvsseo.html">UU VS SEO</a></li>
+                 <li><a href="cms.html">CMS</a></li>
+                 <li><a href="analyse.html">Analyse</a></li>
+                 <li><a href="Kontakt-oss.html">Kontakt oss</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+            <article class="artmain">
+        <h1>Analyse</h1>
+        <p>Her har du en analyse av nettsiden min, og får å analysere nettsiden min har
+            jeg brukt et verktøy som heter lighthouse på google chrome.</p>
+            <h2>Heuristisk Evaluering av min nettside</h2>
+            <p>Nettsiden min er en veldig unik nettside med litt forskjellige blå farger.
+                 Den har et veldig fint design som er veldig enkelt å forstå. det er lett å få
+                 oversikt over hvorm man skal klikke seg inn for å komme inn på litt diverse ting.
+                 den er ikke komplisert i det hele tatt noe som er stor fordel. Kontrasten på nettside er
+                 veldig bra, og fargekombinajsonen er veldig bra. teksten som er på enttsiden lett å lese siden
+                 fargen på skriften og fargen på nettsiden passer til hverandre.
+                 Nettsiden er brukervennlig for alle brukere. Det er mye bra innhold på nettsiden,
+                 og samtidig med at det er et bra og enkelt design.</p>
+
+                    <h3>Analyse av hjemside, UU vs SEO siden og CMS siden</h3>
+                    <img src="analyse.jpg" alt="Screenshot av analysen" class="rpicture">
+                    <h3>Feilmelding ved SEO hjemside, UU vs SEO siden og CMS siden</h3>
+                    <img src="hjemfeil.jpg" alt="Screenshot av feilmedlding" class="rpicture">
+
+                    <h3>Analyse av Kontakt oss siden</h3>
+                    <img src="kontaktanalyse.jpg" alt="Screenshot av feilmedlding" class="rpicture">
+                    
+                    <h3>Feilmelding ved SEO i Kontakt oss siden </h3>
+                    <img src="hjemfeil.jpg" alt="Screenshot av feilmedlding" class="rpicture">
+
+                    <h3>Feilmelding ved UU i Kontakt oss siden </h3>
+                    <img src="feilkontakt1.jpg" alt="Screenshot av feilmelding" class="rpicture">
+                    <img src="feilkontakt2.jpg" alt="Screenshot av feilmedlding" class="rpicture">
+        </article>
+                
+        <div id="information">
+            <article>
+                <h3>Resultat av Analyse av Hjemside, UU VS SEO siden og CMS siden</h3>
+                <img src="resultathjem.jpg" alt="Screenshot av analysen">
+                
+            </article>
+            <article>
+                <h3>Resultat av Kontakt oss siden</h3>
+                <img src="resultathjem.jpg" alt="Screenshot av analysen">
+                
+            </article>
+        </div>
+        <div class="analyse-grid">
+            <div class="setup">
+              <div class="routes"></div>
+              <div class="routes-analyse">SEO feilmedlding på hjemside, UU VS SEO siden, CMS siden og Kontakt oss siden</div>
+              <div class="routes-analyse">UU feilmelding på Kontakt oss siden</div>
+              <div class="routes">UU feilmelding på Kontakt oss siden</div>
+            </div>
+          
+            <div class="setup">
+              <div class="routes">Feilmeldinger</div>
+              <div class="routes">Koden Manglet "Meta description" med "Content" </div>
+              <div class="routes">Bakgrunnsfargen og skrift fargen passet ikke sammen på kontaktskjema,
+                og av den grunn grunn ble kontrasten dårlig.
+              </div>
+              <div class="routes">"Iframe" koden på kontakt oss siden manglet en tittle attribute</div>
+            </div>
+          
+            <div class="setup">
+              <div class="routes">Løsning på problemet</div>
+              <div class="routes"> Denne feilen her var at html koden manglet "Meta description" koden. Det vil si at nettsiden manglet en beskrivelse som er koden «meta description»
+                 og med «content», og i «content» er hvor beskrivelsen skal ligge.
+                  De tvil si at google ikke klarte å lese hva nettsiden mishandle tom og hav den gikk ut på.
+                   Da bestemte jeg meg for å fikse problemet, og da la jeg inn den «Meta description»
+                    koden med en «content» hvor jeg la til en kort beskrivelse om hva nettsiden min handler om.
+                     Denne feilen kom opp på alle de siden mine som er cms, uu vs seo, hjemside og kontakt oss siden.</div>
+              <div class="routes"> Feilen her var at kontrasten på kontakt skjema var ikke helt i orden.
+                 Det vil si at fargene passa ikke hverandre helt.
+                  Da ble det litt utydelig å lese hva som sto på kontaktskjema. 
+                  Da vil det si at det ikke er brukervennlig,
+                  fordi det ikke gikk å lese hva som sto der siden det var lys skrift på hvit bakgrunn.
+                   Da tok jeg også endret fargen på skriften og bakgrunnen slik at problemet ble løst.</div>
+              <div class="routes">Denne feilen her går ut på at det kartet jeg har fikset på kontakt oss siden min mangler er tittle.
+                 Det vil si at «Iframe» I koden min har ikke en title. 
+                 Det er veldig viktig at denne «Iframe» som ligger i html skal ha en tittel.
+                  For at jeg skulle løse dette problemet her. 
+                  Da tok jeg også la til en tittel attributt på koden min slik at denne feilen ble borte.</div>
+            </div>
+          
+            <div class="setup">
+              <div class="routes"></div>
+              <div class="routes"></div>
+              <div class="routes"></div>
+              <div class="routes"></div>
+            </div>
+          </div>
+          <!-- I koden fra linje 92 til 136, det er den koden jeg har brukt for å lage tabellen for Analyse, og jeg har brukt inspirasjon fra denne nettsiden https://stackoverflow.com/questions/56375122/create-responsive-table-using-flexbox -->
+          <div class="linker">
+        <h3>Tilgjengelighetserklæringen</h3>
+        <ul>
+          <li> <a href="file:///Users/ai19/Desktop/Eksamen%20-%20Aman%20Iqbal%20Gul/Web-deleksamen4/Tilgjengelighetserkl%C3%A6ringen.pdf">Tilgjengelighetserklæringen med A, AA og AAA krav (PDF)</a></li>
+        </ul>
+
+        <h3>Kilder til Tilgjengelighetserklæringen</h3>
+  <ul>
+    <li> <a href="https://www.uutilsynet.no/wcag-standarden/wcag-sortert-etter-prinsipp/713">Kilde til uutilsynet (A, AA og AAA kravene)</a></li>
+    <li> <a href="https://www.uutilsynet.no/veiledning/tastaturnavigasjon/37">Kilde til uutilsynet nr 2 (A, AA og AAA kravene)</a></li>
+    <li> <a href="https://www.w3.org/WAI/WCAG21/quickref/?versions=2.0#info-and-relationships">Kilde nr 3 til (A, AA og AAA kravene)</a></li>
+    <li> <a href="https://www.nngroup.com/articles/ten-usability-heuristics/">Kilde til Heuristisk</a></li>
+    <li> <a href="https://www.elegantthemes.com/blog/wordpress/what-is-google-lighthouse-and-how-to-use-it">Kilde til Google Lighthouse (Siden ble brukt for å vite hvordan man skal bruke Google Lighthouse til analysen)</a></li>
+    <li> <a href="https://www.uutilsynet.no/tilgjengelighetserklaering/wcag-sjekkliste-utfylling-av-tilgjengelighetserklaering/1333">Kilde til Mal</a></li>
+  </ul>
+        <p><a href="https://nb-no.facebook.com/" title="facebook" class="fa fa-facebook"></a>
+          <p><a href="https://twitter.com/" title="twitter" class="fa fa-twitter"></a>
+          <p><a href="https://no.pinterest.com" title="pinterest" class="fa fa-pinterest"></a>
+      <!-- Kode hentet fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp -->
+      <!-- https://dequeuniversity.com/rules/axe/4.4/link-name?utm_source=lighthouse&utm_medium=devtools -->
+          </div>
+      </main>
+      <footer>
+        <h3>Kontaktinformajson</h3>
+        <p>Tlf: 90900900</p>
+        <p>Mail: amanig@hiof.no</p>
+        <p>Adresse for Høgskolen: Høgskolen i østfold, B R A Veien 4 , 1757 Halden</p>
+        <!-- ^ Kontaktinformasjon for Hiof hentet fra https://www.hiof.no/om/kontaktinformasjon/ -->
+    </footer>
+    </div>
+</body>
+<!-- I denne koden har jeg brukt inspirasjon fra forelesningene -->
+</html>

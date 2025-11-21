@@ -1,0 +1,228 @@
+body{
+    font-family: sans-serif;
+    /* ^ link https://www.w3schools.com/cssref/pr_font_font-family.asp */
+    margin: auto;
+    background-color: rgb(90, 90, 214);
+}
+
+#web-3{
+    display: grid;
+    grid-template-columns: 2fr;
+    color: white;
+    grid-template-areas: "header"
+                         "main"
+                         "aside"
+                         "footer"
+} 
+/* I "#web-3" har jeg hentet inspirasjon fra forelesningen */
+
+
+header{
+    grid-area: header;
+    /* Hentet inspirasjon fra Forelesningen */
+}
+
+main{
+    grid-area: main;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 2rem;
+    /* I "main" har jeg hentet inspirasjon fra forelesningene */
+    
+}
+
+aside{
+    grid-area: aside;
+    display: flex;
+    flex-wrap: wrap;
+        /* I "aside" har jeg hentet inspirasjon fra forelesningene */
+    
+}
+
+nav{
+    grid-area: nav;
+    padding: 2rem;
+    overflow: auto;
+    background-color: white;
+    /* I "nav har jeg hentet inspirasjon fra forelesnigen */
+    background-image: url(binary.jpg)
+     /* Link til bilde https://www.vecteezy.com/vector-art/204251-binary-code-techno-background */
+    /* For linje 39 ^ link https://www.w3schools.com/cssref/pr_background-image.asp */
+}
+nav ul{
+    display: flex;
+    align-items: baseline;
+    padding: 2rem;
+    justify-content: space-between;
+    background-color: black;
+    overflow: auto;
+    /* i denne "nav ul" har jeg hentet inspirasjon fra forelesningen */
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: lightblue;
+}
+
+#information{
+    display: flex;
+    padding: 4rem;
+    justify-content: space-between;
+    min-width: 200px;
+    flex-wrap: wrap;
+    background-color: rgb(73, 73, 233)
+    /* I "#flex-container" har jeg brukt inspirasjon fra forelesningen */
+}
+/* Endra denne "#information" til flex */
+
+article{
+    margin: 10px;
+    background-color: rgb(74, 45, 155);
+    padding: 2rem;
+    justify-content: center;
+    padding-top: initial;
+    max-width: 300px;
+}
+
+
+section{
+    font-size: medium;
+    padding: 2rem;
+    margin: 5px;
+    text-align: center
+    
+}
+
+footer{
+    grid-area: footer;
+    display: block;
+    padding: 5rem;
+    text-align: center;
+    color: white;
+    background-color: black;
+}
+/* Gjorde denne om til Grid */
+
+.fa{
+    font-size: x-large;
+    width: 40px;
+    text-align: center;
+    text-decoration: none;
+    padding: 30px;
+    margin: 20px;
+    
+    /* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+}
+
+.fa-facebook{
+    background-color: darkblue;
+    color: whitesmoke;
+}
+/* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+
+.fa-twitter{
+    background-color: rgb(25, 122, 154);
+    color: whitesmoke;
+}
+/* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+
+.fa-pinterest{
+    background-color: rgb(160, 13, 13);
+    color: whitesmoke;
+  }
+/* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+
+.fa-facebook:before{
+    font-size: 25px;
+}
+/* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+
+.fa-twitter:before{
+    font-size: 25px;
+}
+/* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+
+.fa-pinterest:before{
+    font-size: 25px;
+}
+/* Hentet inspirasjon fra https://www.w3schools.com/howto/howto_css_social_media_buttons.asp */
+
+#Analysemain img{
+    max-width: 100px;
+    height: 20px;
+}
+
+
+
+#information img{
+    max-width: 190px;
+    height: 200px;
+}
+/* ^ https://www.w3schools.com/css/css3_images.asp */
+
+a{
+    color: white;
+    text-decoration: none;
+    
+}
+
+.button{
+    color: whitesmoke;
+    text-align: right;
+    padding: 10px 15px;
+    background-color: rgb(7, 7, 144);
+}
+/* Hentet inspirasjon fra https://www.w3docs.com/snippets/html/how-to-create-an-html-button-that-acts-like-a-link.html */
+
+@media only screen and (max-width: 434px) {
+    #web-3{
+        display: grid;
+        grid-template-columns: 2fr;
+        color: white;
+        grid-template-areas: "header"
+                             "main"
+                             "aside"
+                             "footer";
+    }
+    body{
+        background-color: rgb(80, 18, 80);
+    }
+}
+/* i "media screen" har jeg hentet inspirasjon fra https://stackoverflow.com/questions/16443380/common-css-media-queries-break-points */
+
+
+@media only screen and (min-width: 435px) and (max-width: 830px){
+    #web-3{
+        display: grid;
+        grid-template-columns: 2fr;
+        color: white;
+        grid-template-areas: "header"
+                             "main"
+                             "aside"
+                             "footer";
+    }
+    body{
+        background-color: darkgreen;
+    }
+
+}
+/* i "media screen" har jeg hentet inspirasjon fra https://stackoverflow.com/questions/16443380/common-css-media-queries-break-points */
+
+@media only screen and (min-width: 831px) {
+    #web-3{
+        display: grid;
+        grid-template-columns: 2fr;
+        color: white;
+        grid-template-areas: "header"
+                             "main"
+                             "aside"
+                             "footer";
+    }
+    body{
+        background-color: rgb(90, 90, 214);
+        
+    }
+    
+
+} 
+/* i "media screen" har jeg hentet inspirasjon fra https://stackoverflow.com/questions/16443380/common-css-media-queries-break-points */
